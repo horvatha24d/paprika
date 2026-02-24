@@ -1,0 +1,49 @@
+body {
+    background-color: #FFEFD5; 
+    color: #8B4513;          
+    font-family: Arial, sans-serif;
+}
+
+.cimkep {
+    border: 1px solid black;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+table {
+    width: 300px;
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.jobb {
+    text-align: center;
+    width: 120px;
+}
+
+
+.zold {
+    text-align: center;
+    background-color: lightgreen;
+}
+
+.sarga {
+    text-align: center;
+    background-color: yellow;
+}
+
+.piros {
+    text-align: center;
+    background-color: red;
+}
+
+.lila {
+    text-align: center;
+    background-color: plum;
+}
